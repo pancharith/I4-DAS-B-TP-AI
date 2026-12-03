@@ -19,7 +19,7 @@ Academic Information
 | [TP02](./TP02-Deep-Neural-Network/) | Deep Neural Network | Completed |
 | [TP03](./TP03/) | Initialization_Regularization | Completed |
 | [TP04](./TP04/) | Optimization | Completed |
-| [TP05]|  | Upcoming |
+| [TP05]|(./TP05/) |          | Completed |
 
 Technologies
 
