@@ -19,7 +19,8 @@ Academic Information
 | [TP02](./TP02-Deep-Neural-Network/) | Deep Neural Network | Completed |
 | [TP03](./TP03/) | Initialization_Regularization | Completed |
 | [TP04](./TP04/) | Optimization | Completed |
-| [TP05]|(./TP05/) |          | Completed |
+| [TP05](./TP05/) | CNN LeNet | Completed |
+| [TP06](./TP06/) | Transfer Learning CNN | Completed |
 
 Technologies
 
