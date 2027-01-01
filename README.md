@@ -21,6 +21,7 @@ Academic Information
 | [TP04](./TP04/) | Optimization | Completed |
 | [TP05](./TP05/) | CNN LeNet | Completed |
 | [TP06](./TP06/) | Transfer Learning CNN | Completed |
+| [TP07](./TP07/) | Object Detection | Completed |
 
 Technologies
 
